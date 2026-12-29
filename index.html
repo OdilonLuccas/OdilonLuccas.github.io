@@ -175,10 +175,10 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);ga
  <div><span class="mono kicker">Experiência</span><h2>Onde parar não é opção</h2><p style="color:var(--soft)">Antes da TI, foram cerca de 9 anos em gastronomia e varejo. Trouxe de lá o atendimento ao público e a calma sob pressão.</p></div>
  <ol class="tl">
   <li><span class="mono when">12/2025 – atual</span><h3>Suporte de TI N2 · Service Desk e Infraestrutura</h3><p class="org">Lanlink Informática · Justiça Federal de Sergipe (JFSE)</p>
-   <ul><li>Suporte N2 a magistrados, servidores e usuários: hardware, software, rede, acesso remoto e sistemas judiciais (PJe, PJeOffice).</li>
+   <ul><li>Suporte N2 a magistrados, servidores e usuários: hardware, software, rede e acesso remoto.</li>
    <li>De 180 a 220 chamados por mês; contas no Active Directory, VPN FortiClient e chamados no GLPI.</li>
-   <li>Resolveu falha que bloqueava o acesso remoto de magistrados a sistemas judiciais, com guia técnico e comunicado aos usuários.</li>
-   <li>Criou artigos de base de conhecimento (VPN, PJeOffice, Outlook, Teams, impressoras, Windows Update) que reduziram chamados repetidos.</li></ul></li>
+   <li>Resolveu falha que bloqueava o acesso remoto de magistrados, com guia técnico e comunicado aos usuários.</li>
+   <li>Criou artigos de base de conhecimento (VPN, Outlook, Teams, impressoras, Windows Update) que reduziram chamados repetidos.</li></ul></li>
   <li><span class="mono when">10/2024 – atual</span><h3>Suporte de TI N2</h3><p class="org">Rede Primavera Saúde · rede hospitalar</p>
    <ul><li>Entrou como estagiário e foi promovido a N1 e depois a N2.</li>
    <li>Responsável pelo suporte no turno noturno (12x36), garantindo a continuidade dos sistemas hospitalares; de 80 a 100 chamados por mês.</li>
@@ -274,7 +274,7 @@ document.getElementById("proj").innerHTML=P.filter(p=>!p.priv).map(p=>`<article 
 document.getElementById("lab").innerHTML=P.filter(p=>p.priv).map(p=>`<article class="card ${cls(p.t)}" id="lab-${p.id}"><span class="mono priv">🔒 ${esc(p.k)}</span><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p>${rel(p)}</article>`).join("");
 const S=[
  ["Suporte e ITSM","Service Desk N1/N2, GLPI, ITIL 4, SLA, base de conhecimento, documentação técnica, suporte presencial e remoto."],
- ["Sistemas","Windows 10/11, Windows Server, Microsoft 365, Active Directory, Linux (Debian, Ubuntu Server), PJe, PJeOffice e PDPJ."],
+ ["Sistemas","Windows 10/11, Windows Server, Microsoft 365, Active Directory, Linux (Debian, Ubuntu Server)."],
  ["Redes","TCP/IP, DNS, DHCP, VLANs, roteamento, IPv6, VPN (FortiClient, WireGuard), Cisco Packet Tracer."],
  ["Segurança","Firewall, WAF, SIEM, análise de logs, fundamentos de pentest (Kali Linux), LGPD e conceitos de SOC."],
  ["Cloud e automação","AWS (EC2), Docker, Terraform, Ansible, n8n, Python, Bash, PowerShell e Git."],
